@@ -2,5 +2,9 @@ Audio-Speech-To-Sign-Language-Converter/A2SL/credentials/service_account.json
 Audio-Speech-To-Sign-Language-Converter/ffmpeg.exe
 push_error.log
 frontend/.env
-config.bat
 node_modules
+
+# environment files
+.env
+.env.*
+!.env.example
